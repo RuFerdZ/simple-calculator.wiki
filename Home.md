@@ -2,6 +2,10 @@
 
 This project implements a simple calculator API using Spring Boot. It provides endpoints for performing basic arithmetic operations, string concatenation, exponentiation, and mathematical functions.
 
+## CICD Pipeline
+
+![image](https://github.com/RuFerdZ/simple-calculator/assets/37113657/17db229b-e845-42cc-bcd2-0a5a7c9b594b)
+
 ## Endpoints (Documentation) 📝
 
 ## Arithmetic Operations ➕➖✖️➗
