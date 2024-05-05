@@ -23,4 +23,7 @@
 
 - This file contains all the dependencies and their configurations.
 
-![image](https://github.com/RuFerdZ/simple-calculator/assets/37113657/005c7b7f-f4a3-4f0e-9014-a0a563ee8d6e)
+<p align="center">
+    <img src="https://github.com/RuFerdZ/simple-calculator/assets/37113657/005c7b7f-f4a3-4f0e-9014-a0a563ee8d6e" alt="image" style="max-width: 50%; height: auto;">
+</p>
+
