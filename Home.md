@@ -1,4 +1,4 @@
-# Simple Calculator API 💻
+# CI/CD Pipeline for Serverless API Deployment using Jenkins and Microsoft Azure 💻
 
 This project implements a simple calculator API using Spring Boot. It provides endpoints for performing basic arithmetic operations, string concatenation, exponentiation, and mathematical functions.
 
